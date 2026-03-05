@@ -2,8 +2,29 @@ header{
     display: flex;
     justify-content: space-between;
     padding: 10px;
-    background-color: #f1f1f1;
+    box-shadow: 0px 2px 4px rgba(0,0,0,0.1);
 }
+
 #logo{
     height: 50px;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+}
+header nav a{
+    text-decoration: none;
+    color: black;
+    margin: 0 10px;
+    font-weight: bold;
+    
+}
+
+footer{
+    background-color: gray;
+    color: white;
+    text-align: center;
+    padding: 20px;
+
 }
