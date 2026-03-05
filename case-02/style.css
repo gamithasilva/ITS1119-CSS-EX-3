@@ -1,0 +1,9 @@
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    background-color: #f1f1f1;
+}
+#logo{
+    height: 50px;
+}
